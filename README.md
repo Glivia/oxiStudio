@@ -1,73 +1,102 @@
-# React + TypeScript + Vite
+# OXi Studio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Onde estratégia encontra design.
 
-Currently, two official plugins are available:
+Site institucional do **OXi Studio**, um estúdio de design gráfico e branding baseado em São Paulo. O site permite que potenciais clientes entrem em contato diretamente com o estúdio, enviem os detalhes do projeto desejado e recebam um orçamento personalizado.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Sobre o Estúdio
 
-## React Compiler
+O OXi Studio oferece serviços de:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Identidade Visual** — logos, manuais de identidade visual e brandbooks
+- **Estratégia de Marca** — posicionamento e direcionamento estratégico de marca
+- **Projetos Digitais** — sites institucionais, landing pages e interfaces
+- **Consultoria** — acompanhamento personalizado e análise de público
 
-## Expanding the ESLint configuration
+## Funcionalidades do Site
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+| Seção | Descrição |
+|---|---|
+| **Início** | Apresentação do estúdio com chamada para ação |
+| **Sobre** | Descrição dos serviços oferecidos |
+| **Projetos** | Portfólio com projetos destacados |
+| **Feedbacks** | Depoimentos de clientes |
+| **Contato** | Formulário para envio de projetos e solicitação de orçamento |
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Formulário de Contato
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+O formulário permite ao cliente enviar:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Nome completo
+- Email
+- Telefone
+- Mensagem com detalhes do projeto desejado
+
+Dessa forma, o estúdio recebe as informações necessárias para preparar e retornar o orçamento.
+
+## Tecnologias Utilizadas
+
+| Tecnologia | Versão |
+|---|---|
+| React | 19.2.5 |
+| TypeScript | ~6.0.2 |
+| Vite | 8.0.10 |
+| Tailwind CSS | 4.2.4 |
+| Lucide React | 1.14.0 |
+
+## Como Rodar o Projeto
+
+### Pré-requisitos
+
+- [Node.js](https://nodejs.org/) (v18 ou superior)
+- Gerenciador de pacotes: npm, yarn ou pnpm
+
+### Instalação
+
+```bash
+# Clone o repositório
+git clone <url-do-repositorio>
+
+# Entre na pasta do projeto
+cd oxiStudio
+
+# Instale as dependências
+npm install
+
+# Inicie o servidor de desenvolvimento
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+O site estará disponível em `http://localhost:5173`.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Build para Produção
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build
 ```
+
+Os arquivos otimizados serão gerados na pasta `dist/`.
+
+## Estrutura do Projeto
+
+```
+oxiStudio/
+├── public/
+│   ├── favicon.svg
+│   └── icons.svg
+├── src/
+│   ├── App.tsx          # Componente principal (toda a aplicação)
+│   ├── index.css        # Configuração do Tailwind CSS
+│   ├── main.tsx         # Ponto de entrada do React
+│   └── assets/
+│       ├── oxi studio.png
+│       └── oxi_studio_2x.png
+├── index.html
+├── package.json
+├── vite.config.ts
+└── README.md
+```
+
+## Licença
+
+© 2026 OXi Studio. Todos os direitos reservados.
